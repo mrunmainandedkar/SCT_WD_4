@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fruit List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="toggle-btn" onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+
+<div class="box">
+    <h2>Fruit List App</h2>
+
+    <input type="text" id="fruitInput" placeholder="Enter fruit name">
+
+    <div class="buttons">
+        <button onclick="addFruit()">Add Fruit</button>
+        <button onclick="removeFruit()">Remove Fruit</button>
+        <button onclick="clearList()">Remove List</button>
+    </div>
+
+    <h3>Your Fruit List:</h3>
+    <ul id="fruitList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
